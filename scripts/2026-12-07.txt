@@ -1,0 +1,39 @@
+Good morning. This is your A.I. news digest for Monday, December 7. Today's episode draws on The Rundown and TLDR A.I.
+
+The biggest story again today is encryption, and this time the focus is on the government's role. According to a report from Axios, highlighted by The Rundown, the U.S. National Security Agency has quietly been screening unreleased frontier A.I. models. Officials reportedly asked labs to pause encryption research after OpenAI, Anthropic, and Google flagged fast progress on math that could crack it. Axios compared the N.S.A.'s close vetting of unreleased A.I. to a secret regulator, and said the Trump administration has "rejected or pulled back several models."
+
+The report says the labs think they could plausibly break encryption "if they threw enough compute at it," though none of them has actually done so. Reuters separately reported that the N.S.A. is weighing rules such as security clearances for lab cryptography staff, and first looks at any code-breaking findings.
+
+OpenAI and Anthropic also went on the record over the weekend with a joint statement. TLDR A.I. summarizes it this way: the two companies separately found weaknesses in some internet cryptography while testing unreleased models. They say the flaws pose no immediate public threat and don't affect N.I.S.T.'s post-quantum standards. They say they reported the flaws to Washington right away, and that they will upgrade their own encryption by June twenty twenty-seven, years earlier than planned. They also warned in the same post that "American labs are not the only research labs."
+
+The Rundown's take: last week was a mess, with rumors of encryption breaks igniting panic and sending crypto prices tumbling. The N.S.A. may be quietly slowing U.S. labs, but it can't stop everyone. The open question is whether banks, payment networks, and the rest of the web can upgrade their locks before a less careful lab or an open-source model gets there.
+
+Our second big story is about pacing the frontier. Anthropic published data on its models' progress, responding to OpenAI's call for labs to agree on shared limits for A.I. development. The move earned thanks from OpenAI C.E.O. Sam Altman, though Anthropic argued that OpenAI's proposed measure falls short as a speed limit on its own.
+
+Here's the debate. OpenAI's proposed limits lean on what's called perplexity, or pretraining loss, a score for how well a raw model predicts text before it's trained into an assistant. TLDR A.I. summarizes Anthropic's paper as saying labs should consider pretraining loss as a pacing metric, but that loss doesn't capture progress from reinforcement learning, and can be manipulated, which might push labs toward even more reinforcement learning and more risk. Anthropic suggests combining loss with other measures, like capability indexes, plus enforced transparency. Anthropic's Jared Kaplan argued that A.I. helping to build better A.I. may be "the most important thing to limit."
+
+Former OpenAI vice president Jerry Tworek, who worked on the o3 model, called the disclosure "an extremely brave statement" with "major implications" for A.I. safety. And notably, Anthropic's charts included three unreleased models, one of which Kaplan described as the company's "most capable internally deployed model." The Rundown points out that the bigger reveal may be those unreleased models sitting on both labs' charts, and progress curves that keep getting steeper.
+
+Staying with safety and OpenAI, there's some friction with outside evaluators. An executive at Apollo Research says OpenAI has limited Apollo's safety evaluation to a narrow slice of one model's training. OpenAI called that a mischaracterization, saying evaluators can access its largest reinforcement learning run to date.
+
+And one more safety-adjacent item: OpenAI researcher Vie McCoy resigned to work full-time on Coevolution, a movement pushing neurotech-boosted human intelligence, warning that the field is headed toward "permanent human disempowerment."
+
+Now to math, where A.I. is producing some striking claims. OpenAI posted an A.I.-written preprint claiming to disprove the smooth four-dimensional Poincaré conjecture. It constructs so-called exotic four-spheres, shapes the conjecture says cannot exist. OpenAI itself cautions that results in its math repository that aren't formally verified could contain errors.
+
+On the verification side, Google DeepMind debuted Formal Papers, a collection of roughly twenty-eight thousand math and computer science papers that its A.I. rewrote in Lean, a language whose proofs a computer can check. The A.I. systems wrote the Lean versions autonomously, drawing on a shared library of reusable definitions and theorems, and added notes wherever a paper didn't translate cleanly.
+
+In product news, Google C.E.O. Sundar Pichai says Gemini app usage is at all-time highs following the release of Gemini four Neon last month. TLDR A.I. describes Neon as relatively affordable, extremely fast, and remarkably intelligent. Google has processed over one hundred trillion cumulative tokens on Neon so far, and subscribers to Google A.I. Ultra, which costs one hundred dollars a month, have more than doubled.
+
+Apple, meanwhile, has discussed an App Store built for A.I. agents, according to Bloomberg's Mark Gurman, as it develops its own assistant to take on OpenAI's Dots and Meta's Muse.
+
+YouTube is ending subscription payouts for songs made entirely by A.I. Those tracks will stay on the platform and can still earn ad money.
+
+On infrastructure, Elon Musk says Colossus 2 will double its one thousand two hundred forty-six megawatts of I.T. power within roughly thirty days.
+
+A few quick research and tool notes. A study called "Benchmarking the Benchmarks" found that official benchmark verifiers failed to approve nearly thirty percent of valid solutions and passed twenty-one percent of faulty ones, skewing rankings on benchmarks like Terminal-Bench and Harvey LAB, and favoring weaker models over stronger ones. Microsoft's Freehand is a general-purpose agent harness that gives a model a shell, its own memory, and a meter, and lets the model decide everything else; its authors say it outscores the first-party harnesses of every model they tested and runs fastest on average. Google introduced commitment tuning, a method that trains reasoning models using only questions and their final answers, without annotated reasoning.
+
+On the model front, both newsletters mention Juice, a new model trained to reason as a designer and to judge good design, available as a research preview. The Rundown also notes MiniMax M4, a large model at budget prices with open weights coming soon, and Black Forest Labs' Flux three point one image model, with three-second generations. And Boson A.I. released Higgs Realtime one point five, for building realtime voice assistants with streaming audio, turn detection, and tool calling.
+
+Finally, a practical tip from The Rundown's team. One staffer used Claude to turn a messy holiday road trip plan into an itinerary: a brain dump of start time, stops, and when they needed to be home, then asking Claude to check drive times, find hotels and food stops near the highway, plan fuel stops based on the car's mileage, and suggest playlists and podcasts. The whole thing took about twenty minutes.
+
+That's the digest for today.
