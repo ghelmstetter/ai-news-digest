@@ -1,0 +1,45 @@
+Good morning. This is your AI news digest for Thursday, December 17. Today's episode draws on The Rundown and TLDR A.I.
+
+We start with a major legal fight over A.I. safety. Attorneys general from four U.S. states have sued OpenAI, Anthropic, Google, Meta, SpaceX, and four Chinese A.I. labs. They are asking a court to freeze what they call "High-Risk A.I." work until outside monitors deem it safe, and they are using the labs' own warnings as key evidence.
+
+The target, according to Kentucky Attorney General Russell Coleman, is A.I. that could cause or enable major harm, not the models most Americans use in their searches and chats. The states want the labs to spend no more than ten percent of their compute on advancing A.I., and at least ten percent on safety. The suit claims Anthropic currently puts seventy percent toward research and development, with safety included in that figure.
+
+New Hampshire's attorney general said the labs are getting what they have said they want, and the suit cites Anthropic C.E.O. Dario Amodei's own support for court orders on risky models. The states also argue that slowing American labs would slow China too, since Chinese progress builds on American models, though a U.S. ruling can't block releases overseas.
+
+The Rundown points out the timing. Just weeks ago, Sam Altman proposed a ceiling on A.I.'s intelligence, and Amodei called for laws that could halt a training run. Now someone appears to be taking them up on it, which leaves the labs in the awkward spot of convincing a judge that the technology they keep calling dangerous isn't dangerous enough to stop.
+
+Next, Google had a busy day, starting with cybersecurity. Both newsletters covered Gemini Titanium, a new frontier model built for cyber defense. In tests on Chrome's code, Google says it found five times more verified vulnerabilities than competing models in its class, and The Rundown reports top scores across both offensive and defensive cybersecurity tests. Access is restricted to vetted groups, such as allied governments and security testing firms.
+
+Google also released two real-time voice and video models, Gemini Live 1 and Gemini Live Duplex 1. The Duplex model can see, listen, and talk at the same time. It keeps listening and watching while it speaks, so you can cut in or show it something on camera mid-conversation. It debuts at number one on the Artificial Analysis speech-to-speech index.
+
+And Google reversed course on A.I. in schools. Back in November, Google's education vice president said Search and A.I. are deeply integrated, meaning schools that blocked student A.I. would also lose Search. That drew criticism from New York City Mayor Zohran Mamdani and Senator Richard Blumenthal, and more than seven hundred Google employees petitioned to let schools opt out. Now, in a one billion dollar settlement with the Federal Trade Commission over claims that it switched Gemini on for kids without asking parents, Google has promised schools a version of Search with no A.I.
+
+Under the deal, Google can't charge more or retaliate against schools and parents that choose A.I.-free Search, and must keep that option open for five years. The previous record under the U.S. children's privacy law was TikTok's four hundred million dollar settlement in August. Google's billion goes to the U.S. Treasury, not to families. The Rundown admits it predicted in November that schools wouldn't get the old version back, and says it was wrong within six weeks.
+
+On a related note, Adobe has added an off switch for generative A.I. in Lightroom and Photoshop, following complaints from photographers and a New York Times request that its freelancers skip the latest version of Photoshop.
+
+Over at Meta, the company released Muse Video 2 and Muse Image 2, new models for making and editing video and images. Video clips run up to thirty seconds and can use images, video, or audio as references, and The Rundown reports the video model took the top spot on the Design Arena leaderboards.
+
+In security deals, Cognition is acquiring Zellic and V12. Zellic is known for its team of top competitive hackers and its work in crypto security, including discovering remote code execution bugs in Telegram and Signal. V12 grew out of Zellic's DARPA research and offers autonomous vulnerability research. The pair will power upcoming services like Devin Security and Red Teaming.
+
+Some research worth knowing about. Epoch A.I. ran an experiment, costing about four point five million dollars, to test how far inference scaling goes on hard, unsolved math problems. Giving models bigger budgets kept paying off, and the gains held as runs got longer and more agents worked together. The models solved six problems with no previously published solution.
+
+A separate study on scaling laws found that pretraining, supervised fine-tuning, and reinforcement learning on code and math together follow the same scaling laws as pretraining alone. The takeaway is that sizing a base model for pretraining by itself is suboptimal; pretraining and post-training need to be sized jointly.
+
+And an essay titled "Lies, Damned Lies, and A.I. Benchmarks" argues that public benchmarks have outsized influence on A.I. spending and on perceptions of who is leading the race, even as researchers keep finding serious flaws in them. The advice: never rely on a single third-party benchmark score, especially when comparing models that are close in performance, and keep looking at your own data.
+
+On the developer front, Hugging Face's tokenizers library reached version one point oh. It runs up to fifty times faster than its last stable release, produces the same token I.D.s as before in ninety-nine point nine nine percent of cases, and now includes a WebAssembly version that runs in browsers. There's also SGLang-Omni, a model server that can transcribe audio, generate speech, and serve models that take audio, images, and video through OpenAI-compatible A.P.I.s.
+
+The Jev model line announced that Jev 1.16 will get long-term support, with a twelve-month deprecation notice and a guaranteed lifespan of twenty-four months. Deprecation notices for versions 1.13 and 1.14 come next month, and Jev will expand beyond the U.S. next year.
+
+Cloudflare published research finding that thirty-two percent of crawler requests are redundant, often fetching content that hasn't changed. It proposes using its network's insight to tell crawlers when content actually changes.
+
+A few quick product notes. Anthropic's Claude for Microsoft 365 now integrates with Outlook, alongside Excel, PowerPoint, and Word. Claude users can also now sign up or sign in to supported plugins with their Claude accounts. Figma's A.I. agent is now available in Slack, where teams can mention Figma to apply feedback to designs, generate prototypes, or turn a conversation into a FigJam board. And OpenAI's Skydive is a ChatGPT mode that runs your Mac as you talk.
+
+In ChatGPT itself, there's a new personalization setting called "Reference my writing style," which lets it learn your phrasing from past messages, and optionally from a connected Gmail or Outlook account, so its email drafts sound more like you.
+
+Rundown educator Nate Grahek says GPT-6.3 Astra, still rolling out to the twenty dollar Plus plan, impressed him as a video editor. On its own, it built a tool to track his lip movements against his voice to catch audio sync problems. He now uses it to cut long podcasts and training videos into personalized ten-minute highlight reels, and predicts that in 2027, more of us will direct our own edits of the videos we watch.
+
+Finally, one item outside the technology itself. Nvidia C.E.O. Jensen Huang reportedly disclosed additional affairs with foreign women at a closed-door House hearing, after previously saying "I don't believe so" when asked about other affairs since 2023.
+
+That's the digest for today.
