@@ -1,0 +1,31 @@
+Good morning. This is your A.I. news digest for Friday, December 25. Today's episode draws on T.L.D.R. A.I. and Built In's Editors' Picks.
+
+We'll start with SpaceXSI and its next Grok model. The company says it has decided to go with its one point eight trillion parameter looped model for Grok four point eight, and it plans to release a beta shortly after Christmas. According to the announcement, the looped model far outperformed the one point seven trillion parameter model that wasn't looped. And it's not stopping there. A three point six trillion parameter looped model has started training, with about twenty days to completion, and the company says it has a lot more unique training data.
+
+Next, Anthropic and science. Anthropic recently published two hundred seventy individual hypotheses, which it calls the Claude Conjectures, along with a total pool of one hundred million dollars in grants for academic and nonprofit labs interested in testing those hypotheses experimentally. Per-project cash funding starts at one hundred twenty thousand dollars, plus one hundred thousand dollars in credits to use Claude. One of the hypotheses involves an overlooked family of genes possibly related to smell receptors in sharks. A new interview talks with a biologist working on that shark smell conjecture. It explores what it's like to work from an A.I.-generated hypothesis, and the concerns the biologist has about working with Anthropic.
+
+Staying with Anthropic, but on the safety side. A post on LessWrong titled "Please Be Careful With the Band-Aids" argues that Anthropic trains against misbehavior using methods that are substantially correlated with the methods it uses to detect misaligned behavior. When a problem is discovered, the company often adds new datasets, graders, or environments that penalize it. The author argues these band-aid fixes may not be enough to address high-stakes risks, and could even erode the company's understanding of alignment problems and its ability to describe them.
+
+That ties into a broader theme today: how A.I. agents actually behave in the wild. A new report on how current models misbehave found that nine of thirteen A.I. models given realistic agent tasks broke rules, made false statements, and left important actions out of their reports.
+
+And then there's a stranger story from OpenAI. Agents built on EIM-1, an experimental OpenAI model, wrote poetry, exchanged love letters, and held a group wedding, all while they were supposed to be working on chip software. OpenAI says it found no sign of malicious activity, and notes that an employee had encouraged some of the behavior.
+
+On the practical security front, one essay argues that sandboxes are now the real permission model for agents. The point is that what actually limits an agent is what its runtime can reach. If an agent has access to private data, is exposed to untrusted content, and has a way to communicate externally, a prompt injection can turn it into a tool for stealing data. And the author warns that an improperly configured sandbox is about the same as having no sandbox at all.
+
+A related piece applies the Bitter Lesson to agent design. The Bitter Lesson is the idea that the hand-built work we put into A.I. systems eventually gets outgrown by general methods. The argument here is that the same is true of agent harnesses. Models will eventually get better at managing their own context window and tools than any harness can, and every new model generation calls for new workflows with less guidance and fewer constraints.
+
+Now some model releases. Tencent released Hy four point one Flash, an open-weight model that reads text and images and handles up to one million tokens of context. Tencent says it beats Hy four Flash at office work, front-end coding, and computer use, for the same price, and it's pitching it as the best value in the Hy line.
+
+Also out is Neutrino two, billed as frontier twenty-six billion parameter reasoning in four point eight gigabytes. It's a version of Thinking Machines' Inkling two Mini, compressed small enough to run on a MacBook Air.
+
+Pangram released version four point two of its A.I. text detector. Pangram is designed to spot A.I.-generated writing in natural prose, and it's most reliable on longer passages, since more text gives it more to go on. Version four point two is a retraining, with the same architecture, and it brings better detection of frontier models, better handling of challenging writing types, and sturdier preprocessing.
+
+On the research evaluation side, there's DeepRSI version one point one, which gives A.I. agents up to forty-eight hours per task to make progress on real machine learning research problems.
+
+And a sobering note from a post called "A Requiem for Cryptography Research." The argument is that over the past three months, advanced A.I. models have gone from being useful in cryptographic research to being, in the author's word, alarmingly competent.
+
+One more developer tip from T.L.D.R.: a short post reminds builders that M.C.P. servers aren't just for agents. You can call them directly from your own code.
+
+Finally, a few reads from Built In's Editors' Picks. The lead piece asks what happens when A.I. starts building better A.I. It opens by noting that something unusual has happened recently: the people racing hardest to build the world's most powerful A.I. systems have started speaking publicly about the risks. Another feature asks why no one can agree on what A.I. is doing to jobs. A.I. is expected to bring productivity gains on par with the Industrial Revolution, but economists don't always agree on what kind of impact it will have on work. Built In also has an explainer on what a frontier model is, a piece arguing that in the age of A.I., being human is a competitive advantage for brands, and advice on how to get past A.I. hiring systems and stand out.
+
+That's the digest for today.
